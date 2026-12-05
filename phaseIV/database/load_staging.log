@@ -1,0 +1,62 @@
+
+SQL*Loader: Release 21.0.0.0.0 - Production on Sat Dec 5 04:20:11 2026
+Version 21.3.0.0.0
+
+Copyright (c) 1982, 2021, Oracle and/or its affiliates.  All rights reserved.
+
+Control File:   C:\agromarket\database\dml\load_staging.ctl
+Data File:      C:\Users\PC\Downloads\FAOSTAT_Rwanda_Agriculture_2022_2024.csv.csv
+  Bad File:     C:\agromarket\database\dml\load_staging.bad
+  Discard File: C:\agromarket\database\dml\load_staging.dsc 
+ (Allow all discards)
+
+Number to load: ALL
+Number to skip: 1
+Errors allowed: 50
+Bind array:     250 rows, maximum of 1048576 bytes
+Continuation:    none specified
+Path used:      Conventional
+
+Table STG_FAOSTAT_RAW, loaded from every logical record.
+Insert option in effect for this table: APPEND
+TRAILING NULLCOLS option in effect
+
+   Column Name                  Position   Len  Term Encl Datatype
+------------------------------ ---------- ----- ---- ---- ---------------------
+DOMAIN_CODE                         FIRST     *   ,  O(") CHARACTER            
+DOMAIN_NAME                          NEXT     *   ,  O(") CHARACTER            
+AREA_CODE_M49                        NEXT     *   ,  O(") CHARACTER            
+AREA_NAME                            NEXT     *   ,  O(") CHARACTER            
+ELEMENT_CODE                         NEXT     *   ,  O(") CHARACTER            
+ELEMENT_NAME                         NEXT     *   ,  O(") CHARACTER            
+ITEM_CODE_CPC                        NEXT     *   ,  O(") CHARACTER            
+ITEM_NAME                            NEXT     *   ,  O(") CHARACTER            
+YEAR_CODE                            NEXT     *   ,  O(") CHARACTER            
+YEAR_VAL                             NEXT     *   ,  O(") CHARACTER            
+UNIT_NAME                            NEXT     *   ,  O(") CHARACTER            
+OBS_VALUE                            NEXT     *   ,  O(") CHARACTER            
+FLAG_CODE                            NEXT     *   ,  O(") CHARACTER            
+FLAG_DESCRIPTION                     NEXT     *   ,  O(") CHARACTER            
+NOTE_TEXT                            NEXT     *   ,  O(") CHARACTER            
+
+
+Table STG_FAOSTAT_RAW:
+  597 Rows successfully loaded.
+  0 Rows not loaded due to data errors.
+  0 Rows not loaded because all WHEN clauses were failed.
+  0 Rows not loaded because all fields were null.
+
+
+Space allocated for bind array:                 967500 bytes(250 rows)
+Read   buffer bytes: 1048576
+
+Total logical records skipped:          1
+Total logical records read:           597
+Total logical records rejected:         0
+Total logical records discarded:        0
+
+Run began on Sat Dec 05 04:20:11 2026
+Run ended on Sat Dec 05 04:20:11 2026
+
+Elapsed time was:     00:00:00.42
+CPU time was:         00:00:00.11
